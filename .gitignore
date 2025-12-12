@@ -1,0 +1,7 @@
+node_modules
+interview/
+.next/
+__pycache__/
+*.pyc
+.env
+
